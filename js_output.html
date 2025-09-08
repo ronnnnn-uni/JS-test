@@ -1,0 +1,38 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <section>
+    <h1> JS Practice </h1>
+    <p id = "demo"> A Sample Paragraph </p>
+
+    <button type = "button" onclick = "changeText()">Try Me </button>
+    </section>
+    <section> 
+    <h1> JS Practice 2 </h1>
+
+    <p id = "demo"> A Sample Paragraph 2 </p>
+    <button type = "button" onclick = "eraseAll()"> Try me </button>
+    </section>
+    <section>
+    <h1> JS Practice </h1>
+    <p> Display an alert box </p>
+    <button type = "button" onclick = "window.alert (123)"> Try me </button>
+    </section>
+
+    <script>
+       function changeText() {
+        document.getElementById("demo").innerText = "This changes only the text";
+       }
+
+       function eraseAll() {
+
+        document.write("Im the only text");
+       }
+
+    </script>
+</body>
+</html>
