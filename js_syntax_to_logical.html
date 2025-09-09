@@ -1,0 +1,62 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <h1>JavaScript Practice </h1>
+    <p id = "demo1"> </p>
+    <p id = "demo2"> </p>
+    <p id = "demo3"> </p>
+
+    <section> 
+        <h1>JavaScript Practice 2</h1>
+        <img onmouseover="enlarge(this)" onmouseout="small(this)" src = "pixelbat.gif" width="128px" height="128px">
+    </section>   
+<script>
+    //this is a comment
+    /* This  is  a
+    multi line comment */
+    let x = 24;
+    let y = 50;
+
+    let z = x + y;
+
+    let a,b,c;
+
+    a = 1; 
+    b = 2; 
+    c = a + b;
+    const e = 2.78;
+
+    function ToCelsius(fahrenheit){
+        return (5/9) * (fahrenheit - 32);
+    }
+    let value = ToCelsius(90);
+
+    function enlarge(x) {
+
+        x.style.height = "256px";
+        x.style.width = "256px";
+
+    }
+
+    function small (x) {
+        
+        
+        x.style.height = "128x";
+        x.style.width = "108px";
+
+    }
+    
+
+    document.getElementById("demo1").innerHTML = z + " is a sum of 24 of 50"; 
+    document.getElementById("demo2").innerHTML = c + " This is an example of statement ";
+    document.getElementById("demo3").innerHTML = "This is a function that calculate 90F to " + value + "C";  
+
+   
+</script> 
+</body>
+</html>
